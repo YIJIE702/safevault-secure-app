@@ -1,8 +1,8 @@
-#SafeVault - Secure Web Application
+# SafeVault - Secure Web Application
 
 ---
 
-##🧭 **Overview**
+## 🧭 **Overview**
 SafeVault is a secure ASP.NET Core Web Application designed to safely manage sensitive user data, including credentials and financial records. This project demonstrates modern secure coding practices and testing principles using Microsoft Copilot for AI-assisted development.
 The application showcases:
 - Input validation to prevent XSS and SQL injection attacks
@@ -14,8 +14,8 @@ This project was developed as part of a learning exercise in secure software eng
 
 ---
 
-##⚙️ **Features**
-###🧩 **Core Features**
+## ⚙️ **Features**
+### 🧩 **Core Features**
 ASP.NET Core 8.0 web application with modular architecture
 Input validation for user data (username, email, password)
 Secure database operations using Entity Framework Core InMemory with parameterized queries
@@ -25,7 +25,7 @@ Admin Dashboard endpoint restricted to admin users
 
 ---
 
-###🚀 **Advanced Features**
+### 🚀 **Advanced Features**
 XSS prevention via input sanitization (HTML encoding)
 Security testing using NUnit for SQL injection and XSS attempts
 Clean separation of services, controllers, and models
@@ -34,7 +34,7 @@ In-memory database to simplify testing and rapid development
 
 ---
 
-##📊 **Security & Validation**
+## 📊 **Security & Validation**
 Input sanitization ensures no malicious scripts or SQL commands are executed
 Parameterized queries prevent SQL injection attacks
 Role-based authorization ensures sensitive features are only accessible to authorized users
@@ -43,7 +43,7 @@ AI-assisted debugging helped identify and fix subtle security issues
 
 ---
 
-##🚀 **Future Enhancements**
+## 🚀 **Future Enhancements**
 Integrate a persistent database (SQL Server/PostgreSQL)
 Expand RBAC to support more granular roles
 Implement distributed caching for performance

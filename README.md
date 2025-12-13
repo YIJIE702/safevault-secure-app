@@ -16,40 +16,40 @@ This project was developed as part of a learning exercise in secure software eng
 
 ## ⚙️ **Features**
 ### 🧩 **Core Features**
-ASP.NET Core 8.0 web application with modular architecture
-Input validation for user data (username, email, password)
-Secure database operations using Entity Framework Core InMemory with parameterized queries
-User authentication using hashed passwords (BCrypt)
-Role-based authorization (Admin/User)
-Admin Dashboard endpoint restricted to admin users
+- ASP.NET Core 8.0 web application with modular architecture
+- Input validation for user data (username, email, password)
+- Secure database operations using Entity Framework Core InMemory with parameterized queries
+- User authentication using hashed passwords (BCrypt)
+- Role-based authorization (Admin/User)
+- Admin Dashboard endpoint restricted to admin users
 
 ---
 
 ### 🚀 **Advanced Features**
-XSS prevention via input sanitization (HTML encoding)
-Security testing using NUnit for SQL injection and XSS attempts
-Clean separation of services, controllers, and models
-AI-assisted coding and debugging using Microsoft Copilot for security improvements
-In-memory database to simplify testing and rapid development
+- XSS prevention via input sanitization (HTML encoding)
+- Security testing using NUnit for SQL injection and XSS attempts
+- Clean separation of services, controllers, and models
+- AI-assisted coding and debugging using Microsoft Copilot for security improvements
+- In-memory database to simplify testing and rapid development
 
 ---
 
 ## 📊 **Security & Validation**
-Input sanitization ensures no malicious scripts or SQL commands are executed
-Parameterized queries prevent SQL injection attacks
-Role-based authorization ensures sensitive features are only accessible to authorized users
-Unit tests simulate attack scenarios to verify the application is resilient against vulnerabilities
-AI-assisted debugging helped identify and fix subtle security issues
+- Input sanitization ensures no malicious scripts or SQL commands are executed
+- Parameterized queries prevent SQL injection attacks
+- Role-based authorization ensures sensitive features are only accessible to authorized users
+- Unit tests simulate attack scenarios to verify the application is resilient against vulnerabilities
+- AI-assisted debugging helped identify and fix subtle security issues
 
 ---
 
 ## 🚀 **Future Enhancements**
-Integrate a persistent database (SQL Server/PostgreSQL)
-Expand RBAC to support more granular roles
-Implement distributed caching for performance
-Add audit logging for security events
-Add a secure frontend using Blazor or React
-Implement multi-factor authentication (MFA)
+- Integrate a persistent database (SQL Server/PostgreSQL)
+- Expand RBAC to support more granular roles
+- Implement distributed caching for performance
+- Add audit logging for security events
+- Add a secure frontend using Blazor or React
+- Implement multi-factor authentication (MFA)
 
 ---
 
